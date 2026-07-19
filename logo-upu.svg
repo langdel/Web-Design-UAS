@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <path id="arcTop" d="M 30,100 A 70,70 0 0 1 170,100" />
+    <path id="arcBottom" d="M 34,112 A 66,66 0 0 0 166,112" />
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="#DFDEDF"/>
+  <circle cx="100" cy="100" r="88" fill="#FFFFFF"/>
+  <path d="M 12,100 A 88,88 0 0 1 188,100 L 188,100 A88,88 0 0 1 12,100 Z" fill="#C92D2E"/>
+  <path d="M 12,100 A 88,88 0 0 0 188,100 L 188,100 A88,88 0 0 0 12,100 Z" fill="#233F66"/>
+  <text font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" letter-spacing="2">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">UNIVERSITAS</textPath>
+  </text>
+  <text font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.5">
+    <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">POTENSI UTAMA</textPath>
+  </text>
+  <!-- topi toga -->
+  <g transform="translate(100,78)">
+    <polygon points="0,-14 34,0 0,14 -34,0" fill="#1B1B1D"/>
+    <rect x="-4" y="0" width="8" height="14" fill="#1B1B1D"/>
+    <circle cx="30" cy="10" r="3.2" fill="#C92D2E"/>
+    <line x1="30" y1="0" x2="30" y2="8" stroke="#1B1B1D" stroke-width="1.5"/>
+  </g>
+  <!-- buku terbuka -->
+  <g transform="translate(100,128)" stroke="#FFFFFF" stroke-width="2.4" fill="none">
+    <path d="M -22,-6 C -12,-12 -4,-10 0,-6 L 0,10 C -4,6 -12,4 -22,10 Z"/>
+    <path d="M 22,-6 C 12,-12 4,-10 0,-6 L 0,10 C 4,6 12,4 22,10 Z"/>
+  </g>
+</svg>
